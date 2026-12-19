@@ -1,8 +1,14 @@
+# Windows / Python 3.12 / CUDA 12.4
+# PyTorch and torchvision
 --extra-index-url https://download.pytorch.org/whl/cu124
 torch==2.6.0+cu124
 torchvision==0.21.0+cu124
+
+# Face detection and image processing
 ultralytics==8.4.177
 opencv-python==5.0.0.93
+
+# Dataset, plotting and classification metrics
 numpy==2.5.2
 pandas==3.0.6
 matplotlib==3.11.2
