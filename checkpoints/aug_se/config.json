@@ -1,0 +1,28 @@
+{
+  "aug": true,
+  "weighted": false,
+  "se": true,
+  "se_reduction": 16,
+  "epochs": 50,
+  "batch_size": 64,
+  "lr": 0.001,
+  "csv": "data/fer2013.csv",
+  "experiment": "aug_se",
+  "device": "cuda",
+  "model": "FaceExpressionCNN",
+  "num_classes": 7,
+  "se_positions": [
+    "after_conv3_pool",
+    "after_conv4_pool"
+  ],
+  "parameters": 1582791,
+  "optimizer": "Adam",
+  "weight_decay": 0.0001,
+  "scheduler": {
+    "name": "ReduceLROnPlateau",
+    "patience": 5,
+    "factor": 0.5
+  },
+  "selection_metric": "val_acc",
+  "torch_version": "2.6.0+cu124"
+}
